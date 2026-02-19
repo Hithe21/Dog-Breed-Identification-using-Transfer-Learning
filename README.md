@@ -108,11 +108,10 @@ http://127.0.0.1:5000
 
 ---
 
-## 🎥 Demo Video
+## 🎬 Demo Video
 
-The project demo video will be available in the `demo/` folder.
+<video src="demo/demo_video.mp4" controls width="700"></video>
 
-(Currently preview image is provided.)
 
 
 ## ⚠️ Note

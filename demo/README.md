@@ -1,5 +1,5 @@
-# 🎥 Project Demo
+## 🎬 Demo Video
 
-The demo video will be uploaded here.
+👉 Download and watch the demo:
 
-(Currently preview image is provided.)
+[▶️ Click to watch demo](demo/demo_video.mp4)
