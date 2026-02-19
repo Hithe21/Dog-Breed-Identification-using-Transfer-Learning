@@ -110,8 +110,9 @@ http://127.0.0.1:5000
 
 ## 🎬 Demo Video
 
-<video src="demo/demo_video.mp4" controls width="700"></video>
+👉 Download and watch the demo:
 
+▶️ [Click to watch demo](demo/demo_video.mp4)
 
 
 ## ⚠️ Note
